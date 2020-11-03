@@ -1,7 +1,7 @@
 * 実装メモ
 
 ** 環境
-macOS 10.13.6（17G14019
+macOS 10.13.6（17G14019)
 
 ** 準備
 *** nginxをインストールする
@@ -47,5 +47,18 @@ $ sudo nginx -s reload
 ** Dockerでコンパイル
 ** DockerでAPPを立ち上げ
 ** Dockerコマンド
+取得済みのイメージを確認する
+$ docker images
+
+コンテナが作成されプロセスを監視する
+$docker ps
+
+コンテナ作成
+$ docker run --name my-nginx -d -p 8080:80 nginx:latest
+
+-d・・・バックグラウンドでDockerコンテナを実行
+-p・・・ポート指定
+--name・・・コンテナに名前をつける
+
 ** 参照リンク
 https://github.com/neuland/micro-frontends/tree/master/2-composition-universal
