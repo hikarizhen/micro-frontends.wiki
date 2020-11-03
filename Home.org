@@ -58,7 +58,7 @@ $ sudo nginx -s reload
 ** DockerでAPPを立ち上げ
 ** Dockerコマンド
 取得済みのイメージを確認する
-
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_images.png?raw=true]]
 =$ docker images=
 
 コンテナが作成されプロセスを監視する
