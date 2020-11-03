@@ -48,8 +48,8 @@ $ sudo nginx -s reload
 ** DockerでAPPを立ち上げ
 ** Dockerコマンド
 取得済みのイメージを確認する
-
 =$ docker images=
+
 コンテナが作成されプロセスを監視する
 =$docker ps=
 
