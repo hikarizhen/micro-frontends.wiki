@@ -1,3 +1,0 @@
-参照リンク
-
-https://github.com/neuland/micro-frontends/tree/master/2-composition-universal
