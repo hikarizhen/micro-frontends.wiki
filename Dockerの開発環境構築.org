@@ -125,6 +125,8 @@ Submodule path 'team-red': checked out 'b561b84b6366ef65b803337a8d52e176c20463f7
 
 =docker-compose up --build=
 
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/start_microfronds.png]]
+
 ファイル変更がある時、再度コンパイル
 
 =docker-compose build --no-cache=
