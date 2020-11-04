@@ -54,13 +54,10 @@ $ sudo nginx -s reload
 
 ** Dockerとは
 
-1,Dockerはミドルウェアのインストールや各種環境設定をコード化して管理します。
-
-2,コード化されたファイルを共有することで、どこでも誰でも同じ環境が作れる。
-
-3,作成した環境を配布しやすい。
-
-4,スクラップ＆ビルドが容易にできる。
+1. Dockerはミドルウェアのインストールや各種環境設定をコード化して管理します。
+1. コード化されたファイルを共有することで、どこでも誰でも同じ環境が作れる。
+1. 作成した環境を配布しやすい。
+1. スクラップ＆ビルドが容易にできる。
 
 イメージ・・・ファイル
 
@@ -83,6 +80,44 @@ https://www.docker.com/
 Docker version 19.03.13, build 4484c46d9d
 
 ** 資材を取得する。
+
+作業フォルダを用意する。
+
+=$ mkdir microfronds=
+
+プロジェクトを取得する。
+
+=$ git clone https://github.com/hikarizhen/micro-frontends.git=
+
+
+team-blue,team-green,team-greenのフォルダは作成されましたが、フォルダは空です。
+続いて、submodule int と　update 処理は必要です。
+
+=$ git submodule init=
+
+Submodule 'team-blue' (https://github.com/hikarizhen/micro-frontends-team-blue.git) registered for path 'team-blue'
+
+Submodule 'team-green' (https://github.com/hikarizhen/micro-frontends-team-green.git) registered for path 'team-green'
+
+Submodule 'team-green (https://github.com/hikarizhen/micro-frontends-team-red.git) registered for path 'team-red'
+
+
+=$ git submodule update=
+
+Cloning into '/Users/jinghuizhen/project/microfronds/micro-frontends/team-blue'...
+
+Cloning into '/Users/jinghuizhen/project/microfronds/micro-frontends/team-green'...
+
+Cloning into '/Users/jinghuizhen/project/microfronds/micro-frontends/team-red'...
+
+Submodule path 'team-blue': checked out '356a308850b16278c2f447ae9220ac017e60a732'
+
+Submodule path 'team-green': checked out '08e1dbf4ccd49d214a479840afd5f658e36af38a'
+
+Submodule path 'team-red': checked out 'b561b84b6366ef65b803337a8d52e176c20463f7'
+
+すべての資材は取得できました。
+
 
 ** Dockerでコンパイル
 
