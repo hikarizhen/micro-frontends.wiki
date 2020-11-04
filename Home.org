@@ -52,8 +52,37 @@ $ sudo nginx -s stop
 $ sudo nginx -s reload
 
 
-** ソース管理
+** Dockerとは
+
+1,Dockerはミドルウェアのインストールや各種環境設定をコード化して管理します。
+
+2,コード化されたファイルを共有することで、どこでも誰でも同じ環境が作れる。
+
+3,作成した環境を配布しやすい。
+
+4,スクラップ＆ビルドが容易にできる。
+
+イメージ・・・ファイル
+
+コンテナ・・・イメージを実行したもの
+
+コンテナを実行するにはイメージが必要です。
+
 ** Dockerインストール
+
+公式ページよりダウンロードします。
+
+https://www.docker.com/
+
+「get started」より「Download for Mac」を押して、左下の「Get Docker Desktop for Mac(stable)」をダウンロード。
+
+無事にインストールあと、ターミナルでDckerのバージョンを確認してみます。
+
+$ docker -v
+Docker version 19.03.13, build 4484c46d9d
+
+** 資材を取得する。
+
 ** Dockerでコンパイル
 
 ビルド＆立ち上げ
