@@ -55,10 +55,31 @@ $ sudo nginx -s reload
 ** ソース管理
 ** Dockerインストール
 ** Dockerでコンパイル
+
+ビルド＆立ち上げ
+=docker-compose up --build=
+
+ファイル変更がある時、再度コンパイル
+=docker-compose build --no-cache=
+
+特定のイメージ（例　nginx）を再度コンパイル
+=docker-compose build --no-cache nginx=
+
 ** DockerでAPPを立ち上げ
+
+[Docker]->[Dashboard]でコンパイルできたAPPを確認できる。
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_images.png]]
+
+手動や、コマンドでAPPを立ち上げる
+
+すべてのサービスを起動する。
+
+=docker-compose up -d =
+
 ** Dockerコマンド
 取得済みのイメージを確認する
-[[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_images.png?raw=true]]
+
 =$ docker images=
 
 コンテナが作成されプロセスを監視する
