@@ -87,12 +87,15 @@ Docker version 19.03.13, build 4484c46d9d
 ** Dockerでコンパイル
 
 ビルド＆立ち上げ
+
 =docker-compose up --build=
 
 ファイル変更がある時、再度コンパイル
+
 =docker-compose build --no-cache=
 
 特定のイメージ（例　nginx）を再度コンパイル
+
 =docker-compose build --no-cache nginx=
 
 ** DockerでAPPを立ち上げ
