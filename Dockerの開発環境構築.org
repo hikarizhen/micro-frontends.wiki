@@ -138,7 +138,7 @@ Already up to date.
 
 =$git add <stuff>=
 
-=$git commit -m <comment>"=
+=$git commit -m <comment>=
 
 =$git push=
 
