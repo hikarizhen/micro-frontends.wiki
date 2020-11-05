@@ -145,7 +145,9 @@ Submodule path 'team-red': checked out 'b561b84b6366ef65b803337a8d52e176c20463f7
 
 すべてのサービスを起動する。
 
-=docker-compose up -d =
+=docker-compose up -d=
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_startup.png]]
 
 ** Dockerコマンド
 取得済みのイメージを確認する
@@ -165,6 +167,51 @@ Submodule path 'team-red': checked out 'b561b84b6366ef65b803337a8d52e176c20463f7
 -p・・・ポート指定
 
 --name・・・コンテナに名前をつける
+
+** MicroFronds動作確認
+
+各チームのExpressサーバーは別々です。
+
+一応curlで　確認してみる。
+
+=$ curl http://127.0.0.1:3001/blue-basket=
+
+<div class="empty">basket: 0 item(s)</div>jingnoMacBook-ea:var
+
+■緑チーム
+
+タスク：推奨商品を表示する。
+
+team_green_1  | >> http://127.0.0.1:3002/green-recos
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/green_teams.png]]
+
+■青チーム
+
+タスク：購入ボタンを表示する。
+
+team_blue_1   | >> http://127.0.0.1:3001/blue-buy
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/blue_buy.png]]
+
+タスク：購入処理、購入バスケットを表示する。
+
+team_blue_1   | >> http://127.0.0.1:3001/blue-basket
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/blue_basket.png]]
+
+■赤チーム
+
+タスク：　全体的な画面設計
+
+team_red_1    | >> http://127.0.0.1:3003/
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/red_team.png]]
+
+
+■Superプロジェクト
+
+
 
 ** 参照リンク
 
