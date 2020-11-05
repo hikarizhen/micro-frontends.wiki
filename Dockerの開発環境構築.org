@@ -132,6 +132,28 @@ Already up to date.
 
 この場合は親のプロジェクトは更新されません。
 
+■サブモジュールの内容をPUSHする
+
+=$ cd path/to/submodule=
+
+=$ git add <stuff>=
+
+=$ git commit -m "comment"=
+
+=$ git push=
+
+※注意　サブモジュールを更新するだけで、親プロジェクトに変更を反映されません。
+
+■親プロジェクトに変更を反映する。
+
+=$ cd /main/project=
+
+=$ git add path/to/submodule=
+
+=$ git commit -m "updated my submodule"=
+
+=$ git push=
+
 ** Dockerでコンパイル
 
 ビルド＆立ち上げ
