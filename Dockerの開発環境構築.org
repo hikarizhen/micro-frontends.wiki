@@ -239,6 +239,15 @@ DockerのImagesで　micro-frontends_nginx_1nginx:1-alpine　のログを確認�
     同じような問題がありますが、具体的解決方法は提示しません。
 
     No, that's not an issue. 1.19 introduced an entrypoint and a few scripts to alter the configuration on the start of the container.
+
+** 課題
+nginx のバージョンなど情報を確認する。
+
+=$ docker inspect nginx:1-alpine=
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_inspect.png]]
+
+
 ** 参照リンク
 
 https://github.com/neuland/micro-frontends/tree/master/2-composition-universal
