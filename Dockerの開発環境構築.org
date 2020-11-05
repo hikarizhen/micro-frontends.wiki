@@ -232,6 +232,7 @@ DockerのImagesで　micro-frontends_nginx_1nginx:1-alpine　のログを確認�
 
 /docker-entrypoint.sh: Configuration complete; ready for start up
 
+　→　課題へ
 
 ** 参照リンク
 
