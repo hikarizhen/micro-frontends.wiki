@@ -118,6 +118,17 @@ Submodule path 'team-red': checked out 'b561b84b6366ef65b803337a8d52e176c20463f7
 
 すべての資材は取得できました。
 
+■特定チームの資材を更新
+
+=$ cd team-blue=
+
+=$ git pull origin master=
+
+From https://github.com/hikarizhen/micro-frontends-team-blue
+
+ * branch            master     -> FETCH_HEAD
+
+Already up to date.
 
 ** Dockerでコンパイル
 
