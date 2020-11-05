@@ -130,6 +130,8 @@ From https://github.com/hikarizhen/micro-frontends-team-blue
 
 Already up to date.
 
+この場合は親のプロジェクトは更新されません。
+
 ** Dockerでコンパイル
 
 ビルド＆立ち上げ
