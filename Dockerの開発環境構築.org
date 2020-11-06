@@ -360,7 +360,9 @@ nginx のバージョンなど情報を確認する。
 
 ** 参照リンク
 Micro-Frontendsサンプル
+
 https://github.com/neuland/micro-frontends/tree/master/2-composition-universal
 
 環境構築
+
 https://tt-computing.com/docker-nginx1_19-php7_4-mariadb10_5
