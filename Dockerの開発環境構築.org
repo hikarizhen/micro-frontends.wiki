@@ -244,8 +244,23 @@ team_red_1    | >> http://127.0.0.1:3003/
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/red_team.png]]
 
 
-■Superプロジェクト
+■親プロジェクト
 
+http://127.0.0.1:3000/
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/main_red.png]]
+
+商品を選択し、関連商品が表示される。
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/main_green.png]]
+
+
+購入プロセス、Buyボタンを押す
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/main_bue.png]]
+
+
+エラー対応：
 画面は立ち上げませんでした。
 
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/super_error.png]]
@@ -287,10 +302,10 @@ nginx のバージョンなど情報を確認する。
 
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/ngnix_config.png]]
 
-* event {} ブロックを追加しないこと。
-* http {} ブロックはいらない
-* log ファイルの出力箇所はローカルディレクトリではなく、「/var/log/nginx/access.log」を設定すること。
-* root の参照箇所はローカルディレクトリではなく　「/usr/share/nginx/html」を設定すること。
+1. event {} ブロックを追加しないこと。
+1. http {} ブロックはいらない
+1. log ファイルの出力箇所はローカルディレクトリではなく、「/var/log/nginx/access.log」を設定すること。
+1. root の参照箇所はローカルディレクトリではなく　「/usr/share/nginx/html」を設定すること。
 
 ** 参照リンク
 Micro-Frontendsサンプル
