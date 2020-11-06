@@ -282,7 +282,19 @@ nginx のバージョンなど情報を確認する。
 
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/docker_inspect.png]]
 
+→　問題はDockerに対しての理解は浅いです。
+　 NgnixのConfigファイルをローカルディレクトリに設定しないこと。
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/ngnix_config.png]]
+
+* event {} ブロックを追加しないこと。
+* http {} ブロックはいらない
+* log ファイルの出力箇所はローカルディレクトリではなく、「/var/log/nginx/access.log」を設定すること。
+* root の参照箇所はローカルディレクトリではなく　「/usr/share/nginx/html」を設定すること。
 
 ** 参照リンク
-
+Micro-Frontendsサンプル
 https://github.com/neuland/micro-frontends/tree/master/2-composition-universal
+
+環境構築
+https://tt-computing.com/docker-nginx1_19-php7_4-mariadb10_5
