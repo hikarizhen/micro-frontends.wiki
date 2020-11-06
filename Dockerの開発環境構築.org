@@ -79,7 +79,15 @@ https://www.docker.com/
 
 Docker version 19.03.13, build 4484c46d9d
 
-** Gitで開発チームを組む
+** Micro-Frontendsの考え方
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/thinkOfMicroFront.png]]
+
+** Gitで各チームの資材を管理する
+
+リポジトリ管理のイメージ
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/source_mng.png]]
 
 各チームのリポジトリを作成する。
 
