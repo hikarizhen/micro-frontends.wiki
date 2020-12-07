@@ -1,0 +1,19 @@
+
+WikiをPDFに
+
+ツール：
+
+https://github.com/yakivmospan/github-wikito-converter
+
+* ■インストール
+
+=npm install -g github-wikito-converter=
+
+* 変換
+** Clone your github wiki for example
+=git clone https://github.com/hikarizhen/micro-frontends.wiki.git=
+
+** Convert your wiki
+
+=gwtc ./github-wikito-converter.wiki=
+
