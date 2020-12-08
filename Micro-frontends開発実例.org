@@ -311,6 +311,14 @@ http://127.0.0.1:3000/
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/main_buy.png]]
 
 
+* ソース分析
+
+** 画面初期化
+
+** 動作
+
+
+
 ** エラー対応：
 画面は立ち上げませんでした。
 
