@@ -315,6 +315,10 @@ http://127.0.0.1:3000/
 
 ** 画面初期化
 
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/layout.png]]
+
+blue-team配下に/blue/fragments.jsは存在しない、問題はなさそうです。
+
 
 
 ** 動作
