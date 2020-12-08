@@ -315,12 +315,30 @@ http://127.0.0.1:3000/
 
 ** 画面初期化
 
+
+
 ** 動作
 
 動作流れ：
 
+=team-red/src/server.js=
+
+app.get('/:sku?', (req, res) => {
+
+  const { sku } = req.params;
+
+  const html = renderPage(sku);
+
+  res.render('layout', { html });
+
+});
+
+  res.render('layout', { html });
+→　layout.ejs　をロードする。
+
 [[https://github.com/hikarizhen/resource/blob/main/microfronds/renderPage.png]]
 
+** データ
 
 
 ** エラー対応：
