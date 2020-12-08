@@ -344,6 +344,11 @@ app.get('/:sku?', (req, res) => {
 
 ** データ
 
+render.js の先頭分データの定義があります、DBから取得するはずです。
+
+例：=red-team/src/page/render.js=
+
+[[https://github.com/hikarizhen/resource/blob/main/microfronds/sample_data.png]]
 
 ** エラー対応：
 画面は立ち上げませんでした。
