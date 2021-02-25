@@ -9,12 +9,12 @@
 
 # MarkDownでドキュメントを書こう
 ## 資材整理
- --images
- --docs
-   index.md
-   build.md
-   release.md
-   createdb.md
+` --images`
+ `--docs`
+   `index.md`
+   `build.md`
+   `release.md`
+   `createdb.md`
 
 ## リンクを追加
-[build](build.md)
+`[build](build.md)`
