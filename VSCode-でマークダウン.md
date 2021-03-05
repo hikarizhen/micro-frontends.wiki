@@ -8,13 +8,96 @@
 .md ファイルを開いているときに、`「Command + Shift + P」`を押して、上のコマンドパレットに `「Markdown: Open Preview to the Side」`と入力し選択すると、右側にマークダウンのプレビューを表示することができます。
 
 # MarkDownでドキュメントを書こう
+
 ## 資材整理
 ` --images`
+
  `--docs`
+
    `index.md`
+
    `build.md`
+
    `release.md`
+
    `createdb.md`
 
+## Markdown記法
+### 見出し
+
+# これはH1タグです
+
+## これはH2タグです
+
+###### これはH6タグです
+
+## 打ち消し線
+
+打ち消し線を使うには ~~ で囲みます。
+
+~~打ち消し~~
+
+### Code - コードの挿入
+(空行)
+```
+ This is code sample
+ the 2nd line
+ the 3rd line
+```
+(空行)
+
+### コマンドをバッククォートで囲めましょう
+
+`バッククオート` や ``2連続バッククオート`` も記述できます。
+
+### 文字に色をつける。
+
+`#ffce44`
+
+`rgb(255,0,0)`
+
+`rgba(0,255,0,0.4)`
+
+`hsl(100, 10%, 10%)`
+
+`hsla(100, 24%, 40%, 0.5)`
+
 ## リンクを追加
+
 `[build](build.md)`
+
+## Master-Detail
+
+<details><summary>サンプルコード</summary>
+<div>
+
+\```rb
+puts 'Hello, World'
+\```
+
+</div>
+</details>
+
+
+## Horizontal rules - 水平線
+
+* * *
+***
+*****
+- - -
+---------------------------------------
+
+## Images - 画像埋め込み
+
+![代替テキスト](画像のURL)
+
+## Table
+
+| Left align | Right align | Center align |
+|:-----------|------------:|:------------:|
+| This       | This        | This         |
+| column     | column      | column       |
+| will       | will        | will         |
+| be         | be          | be           |
+| left       | right       | center       |
+| aligned    | aligned     | aligned      |
