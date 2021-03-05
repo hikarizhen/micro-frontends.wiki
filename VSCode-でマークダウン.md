@@ -9,19 +9,6 @@
 
 # MarkDownでドキュメントを書こう
 
-## 資材整理
-` --images`
-
- `--docs`
-
-   `index.md`
-
-   `build.md`
-
-   `release.md`
-
-   `createdb.md`
-
 ## Markdown記法
 ### 見出し
 
@@ -89,7 +76,9 @@ puts 'Hello, World'
 
 ## Images - 画像埋め込み
 
-![代替テキスト](画像のURL)
+`![代替テキスト](img_url)`
+
+![代替テキスト](https://github.com/hikarizhen/resource/blob/main/gdb/profile.png)
 
 ## Table
 
