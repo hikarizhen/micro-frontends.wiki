@@ -74,11 +74,6 @@ puts 'Hello, World'
 - - -
 ---------------------------------------
 
-## Images - 画像埋め込み
-
-`![代替テキスト](img_url)`
-
-![代替テキスト](https://github.com/hikarizhen/resource/blob/main/gdb/profile.png)
 
 ## Table
 
@@ -90,3 +85,28 @@ puts 'Hello, World'
 | be         | be          | be           |
 | left       | right       | center       |
 | aligned    | aligned     | aligned      |
+
+# CheckBox
+
+Disc型の記述の後ろに[ ]を入れるとチェックボックスが生成されます。
+チェックが入った状態のボックスを生成する場合は[x]を入力します。
+前後にスペースが必要です
+- [ ] タスク1
+- [x] タスク2
+
+# Definition型
+
+<dl>
+  <dt>リンゴ</dt>
+  <dd>赤いフルーツ</dd>
+  <dt>オレンジ</dt>
+  <dd>橙色のフルーツ</dd>
+</dl>
+
+
+
+## Images - 画像埋め込み
+
+`![代替テキスト](img_url)`
+
+![代替テキスト](https://github.com/hikarizhen/resource/blob/main/gdb/profile.png)
